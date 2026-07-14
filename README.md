@@ -133,6 +133,9 @@ cd dns-service
 # 安装 Python 依赖
 pip install -r requirements.txt
 
+# 创建数据库目录
+mkdir -p instance
+
 # 初始化数据库（创建默认 admin/admin 账号）
 python3 init_db.py
 
